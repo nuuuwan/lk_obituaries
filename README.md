@@ -2,7 +2,7 @@
 
 Crawls data about Obituaries in Sri Lanka.
 
-Last run at **2026-12-16 18:04:25**.
+Last run at **2026-12-16 18:35:18**.
 
 ## Sources
 
